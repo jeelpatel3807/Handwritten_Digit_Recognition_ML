@@ -5,7 +5,7 @@ A complete machine learning and web application project that trains a Multi-Laye
 ---
 
 ## 🚀 Key Features
-
+  
 *   **Interactive Web UI**: Draw numbers (0-9) on a clean, modern canvas interface, or upload images directly.
 *   **Real-time Recognition**: Instant predictions with confidence scores returned from the Flask backend.
 *   **Fully Preprocessed Pipeline**: Auto-scales and converts user drawings (grayscale, 28x28 resize, color inversion, and normalization) to match the exact format of the MNIST training dataset.
@@ -80,7 +80,6 @@ python train.py
 ```
 *   This will save the trained model as `mnist_model.pkl`.
 *   It also generates `sample_predictions.png` showing predictions on the test dataset.
-*   *Expected accuracy is typically between 96% and 98% with the default settings.*
 
 ### Step 2: Run the Web Server
 Launch the Flask development server:
